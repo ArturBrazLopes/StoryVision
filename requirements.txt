@@ -1,0 +1,7 @@
+torch
+transformers
+pillow
+pyttsx3
+python-dotenv
+
+//pip install -r requirements.txt
